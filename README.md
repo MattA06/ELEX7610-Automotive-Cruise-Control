@@ -21,10 +21,13 @@ The project extends the cruise control example provided by the University of Mic
 
 ## Repository Contents
 
-| File | Description |
+| File or Folder | Description |
 |---|---|
-| CruiseControl.m | MATLAB script containing mathematical calculations, controller design, simulations, plots, and numerical results. |
+| CruiseControl.m | MATLAB script containing calculations, controller design, simulations, plots, and numerical results. |
 | CruiseControlPI.slx | Simulink model containing the PI controller, road gradient disturbance, driving-force saturation, and anti-windup mechanism. |
+| Engineering_Notes.md | Engineering decisions, observations, lessons learned, and potential improvements. |
+| Initial Written Notes/ | Original handwritten calculations, mathematical derivations, and block diagrams developed throughout the project. |
+| Simulation Results/ | All 17 figures generated through MATLAB and Simulink. |
 | README.md | Project overview and reproduction instructions. |
 
 ## Software Requirements
